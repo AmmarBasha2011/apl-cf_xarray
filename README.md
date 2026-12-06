@@ -24,7 +24,7 @@ pip install cf_xarray
 
 ## الكلمات اللي بتضيفها
 
-**98 عنصراً عربياً** (الدوال: 93، الثوابت: 5).
+**96 عنصراً عربياً** (الدوال: 91، الثوابت: 5).
 
 | الكلمة | تقابل في Python | النوع |
 |---|---|---|
@@ -50,7 +50,6 @@ pip install cf_xarray
 | `كف_كساري_اكسيسور_CF_داتاسيت_اكسيسور_ديكود_فيرتيكال_كوردس` | `cf_xarray.accessor.CFDatasetAccessor.decode_vertical_coords` | دالة |
 | `كف_كساري_اكسيسور_إنشاء_علم_قاموس` | `cf_xarray.accessor.create_flag_dict` | دالة |
 | `كف_كساري_اكسيسور_ابلي_مابير` | `cf_xarray.accessor.apply_mapper` | دالة |
-| `كف_كساري_اكسيسور_جريد_مابينج` | `cf_xarray.accessor.GridMapping` | دالة |
 | `كف_كساري_اكسيسور_رتّب_ميب_هاشابل` | `cf_xarray.accessor.sort_maybe_hashable` | دالة |
 | `كف_كساري_اكسيسور_علم_بارام` | `cf_xarray.accessor.FlagParam` | دالة |
 | `كف_كساري_باراميتريك_اتموسفير_سليف` | `cf_xarray.parametric.AtmosphereSleve` | دالة |
@@ -108,19 +107,18 @@ pip install cf_xarray
 | `كف_كساري_جيوميتري_ينكود_جيوميتريس` | `cf_xarray.geometry.encode_geometries` | دالة |
 | `كف_كساري_خيارات_ضبط_خيارات` | `cf_xarray.options.set_options` | دالة |
 | `كف_كساري_سجريد_بارس_اكسيس` | `cf_xarray.sgrid.parse_axes` | دالة |
-| `كف_كساري_سجريد_جلب_توبولوجي_كوردس` | `cf_xarray.sgrid.get_topology_coords` | دالة |
 | `كف_كساري_فورماتينج_جد_ضبط_بيتس` | `cf_xarray.formatting.find_set_bits` | دالة |
 | `كف_كساري_فورماتينج_ماك_نص_سيكتيون` | `cf_xarray.formatting.make_text_section` | دالة |
 | `كف_كساري_كودينج_ديكود_كومبريس_إلى_مولتي_فهرس` | `cf_xarray.coding.decode_compress_to_multi_index` | دالة |
 | `كف_كساري_كودينج_ينكود_مولتي_فهرس_اس_كومبريس` | `cf_xarray.coding.encode_multi_index_as_compress` | دالة |
 | `كف_كساري_هيلبيرس_باوندس_إلى_فيرتيسيس` | `cf_xarray.helpers.bounds_to_vertices` | دالة |
 | `كف_كساري_هيلبيرس_فيرتيسيس_إلى_باوندس` | `cf_xarray.helpers.vertices_to_bounds` | دالة |
+| `كف_وتيلس_بارس_سيل_ميثودس_اتر` | `cf_xarray.utils.parse_cell_methods_attr` | دالة |
 | `كف_كساري_وتيلس_بارس_كف_ستاندارد_اسم_تابل` | `cf_xarray.utils.parse_cf_standard_name_table` | دالة |
 | `كف_كساري_وتيلس_جد_ستاك_ليفيل` | `cf_xarray.utils.find_stack_level` | دالة |
 | `كف_كساري_وتيلس_دائماً_يتيرابل` | `cf_xarray.utils.always_iterable` | دالة |
 | `كف_كساري_وتيلس_يميت_وسير_ليفيل_وارنينج` | `cf_xarray.utils.emit_user_level_warning` | دالة |
 | `كف_كساري_وتيلس_ينفيرت_مابينجس` | `cf_xarray.utils.invert_mappings` | دالة |
-| `كف_كساري_وجريد_جلب_ميش_فاريابليس` | `cf_xarray.ugrid.get_mesh_variables` | دالة |
 | `كف_كساري_جيوميتري_TYPE_تشيكينج` | `cf_xarray.geometry.TYPE_CHECKING` | ثابت |
 | `كف_كساري_جيوميتري_جيوميتري_كونتينير_NAME` | `cf_xarray.geometry.GEOMETRY_CONTAINER_NAME` | ثابت |
 | `كف_كساري_جيوميتري_فيتوريس_DIM_NAME` | `cf_xarray.geometry.FEATURES_DIM_NAME` | ثابت |
