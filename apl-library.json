@@ -1,20 +1,20 @@
 {
-  "name": "cf_xarray",
-  "package": "cf_xarray",
-  "version": "1.0.0",
-  "title": "مكتبة cf_xarray — مكتبة cf_xarray للغة APL للغة APL",
-  "description": "مكتبة cf_xarray للغة APL. كلمات عربية للغة APL تلف حزمة cf_xarray.",
-  "entry": "cf_xarray_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "cf_xarray"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "cf_xarray"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-cf_xarray"
+ "name": "cf_xarray",
+ "package": "cf_xarray",
+ "version": "1.0.0",
+ "title": "مكتبة cf_xarray للغة APL",
+ "description": "مكتبة cf_xarray للغة APL. كلمات عربية للغة APL تلف حزمة cf_xarray.",
+ "entry": "cf_xarray_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "cf_xarray"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "cf_xarray"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-cf_xarray"
 }
