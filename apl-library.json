@@ -3,7 +3,7 @@
  "package": "cf_xarray",
  "version": "1.0.0",
  "title": "مكتبة cf_xarray للغة APL",
- "description": "مكتبة cf_xarray للغة APL. كلمات عربية للغة APL تلف حزمة cf_xarray.",
+ "description": "استخدام سمات CF على كائنات xarray بأسماء عربية: الإسقاط وإضافة السمات القياسية.",
  "entry": "cf_xarray_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
